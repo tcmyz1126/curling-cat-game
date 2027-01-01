@@ -16,3 +16,9 @@ Open `game/index.html` in a desktop browser. It plays offline with no network re
 ## License
 
 MIT
+
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/tcmyz1126/curling-cat-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/tcmyz1126/curling-cat-game/reward.svg)
+
+Competition: https://make.fun/bounty/best-curling-game-20261228-2125
