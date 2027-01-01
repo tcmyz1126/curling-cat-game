@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/tcmyz1126/curling-cat-game/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/tcmyz1126/curling-cat-game/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
+[Make the best curling game on make.fun](https://make.fun/bounty/best-curling-game-20261228-2125)
+
 # Curling Cat Game
 
 A cute curling mini-game with drag-to-shoot stones, spin control, sweeping, tactical AI, and Dahuang the orange-white cat as referee.
